@@ -1,0 +1,12 @@
+# data is not redistributed, see data/README.md
+data/*.csv
+data/*.zip
+data/archive/
+
+runs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store

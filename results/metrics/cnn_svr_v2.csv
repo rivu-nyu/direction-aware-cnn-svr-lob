@@ -1,0 +1,5 @@
+model,levels,window,ofi,mse,r2
+"CNN-SVR v2 (trained conv + direction loss, dynamic eps)",5,100,False,28.79418612384611,0.9979605540788952
+"CNN-SVR v2 (trained conv + direction loss, dynamic eps)",10,100,False,28.049242842729626,0.9980133172141196
+CNN + sklearn RBF SVR (same features),5,100,False,34.3817151419584,0.9975647983796012
+CNN + sklearn RBF SVR (same features),10,100,False,33.56385228104621,0.997622726291456
